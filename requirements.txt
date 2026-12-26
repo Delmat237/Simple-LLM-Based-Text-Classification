@@ -1,0 +1,12 @@
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+seaborn
+wordcloud
+vaderSentiment
+sentence-transformers
+transformers
+torch
+kagglehub

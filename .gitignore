@@ -1,0 +1,12 @@
+# données et embeddings (lourds, non versionnés)
+data/*
+!data/.gitkeep
+embeddings/*
+!embeddings/.gitkeep
+# identifiants : ne JAMAIS les publier
+kaggle.json
+.env
+# divers
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
